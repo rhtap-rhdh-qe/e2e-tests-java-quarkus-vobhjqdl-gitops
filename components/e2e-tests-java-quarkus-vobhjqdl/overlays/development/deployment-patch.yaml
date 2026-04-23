@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-java-quarkus-vobhjqdl:d27482ff0e255f40388453737b687401715053ba
+        - image: quay.io/rhtap_qe/e2e-tests-java-quarkus-vobhjqdl:9349c2fe9ed92cf8218cd2fcf1803b26dba3dc25
           name: container-image
